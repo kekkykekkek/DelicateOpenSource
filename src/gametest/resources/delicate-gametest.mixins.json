@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "dev.delicate.gametest.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinMinecraftServer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

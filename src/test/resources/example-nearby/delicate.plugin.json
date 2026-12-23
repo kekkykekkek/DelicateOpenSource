@@ -1,0 +1,10 @@
+{
+  "id": "nearby",
+  "name": "Nearby Players",
+  "version": "1.0",
+  "api": 1,
+  "main": "com.example.nearby.NearbyPlugin",
+  "package": "com.example.nearby",
+  "authors": ["Delicate"],
+  "permissions": ["modules", "render.hud", "world.read"]
+}

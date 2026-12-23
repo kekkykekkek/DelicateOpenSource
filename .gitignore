@@ -1,0 +1,25 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+!plugin-templates/*/gradle/wrapper/gradle-wrapper.jar
+
+# Dev client
+run/
+logs/
+*.log
+hs_err_pid*
+replay_pid*
+
+# Editors and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/

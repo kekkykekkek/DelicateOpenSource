@@ -1,0 +1,18 @@
+[Unit]
+Description=Check that Delicate's config share server answers and has room
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=delicate-share
+Group=delicate-share
+StateDirectory=delicate-share
+# DELICATE_SHARE_WEBHOOK=<Discord webhook URL> goes in this file; without it, problems only show in the journal.
+EnvironmentFile=-/etc/delicate-share/alert.env
+ExecStart=/usr/bin/python3 /opt/delicate-share/delicate_share.py check --url https://share.delicateclient.dev --state /var/lib/delicate-share/check-state.json --max-db-mb 512 --db /var/lib/delicate-share/configs.db
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/delicate-share

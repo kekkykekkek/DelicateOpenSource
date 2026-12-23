@@ -1,0 +1,13 @@
+{
+  "id": "example-sandboxed",
+  "name": "Example (Sandboxed)",
+  "version": "${version}",
+  "description": "A marker in the world, a setting, a command and saved data, inside the sandbox",
+  "authors": ["you"],
+  "url": "https://github.com/you/example-plugin",
+  "main": "com.example.sandboxed.ExamplePlugin",
+  "package": "com.example.sandboxed",
+  "api": 1,
+  "minecraft": ["${minecraft}"],
+  "permissions": ["modules", "render.world", "commands", "storage"]
+}

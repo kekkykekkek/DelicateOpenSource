@@ -1,0 +1,10 @@
+{
+  "id": "nopush",
+  "name": "No Push",
+  "version": "1.0",
+  "api": 1,
+  "main": "com.example.nopush.NoPushPlugin",
+  "package": "com.example.nopush",
+  "authors": ["Delicate"],
+  "permissions": ["modules", "world.read", "packets.read", "packets.modify"]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "example-kotlin",
+  "name": "Example (Kotlin)",
+  "version": "${version}",
+  "description": "A module, a command and a HUD part, written in Kotlin",
+  "authors": ["you"],
+  "url": "https://github.com/you/example-plugin",
+  "main": "com.example.delicate.ExamplePlugin",
+  "api": 1,
+  "minecraft": ["${minecraft}"],
+  "depends": []
+}

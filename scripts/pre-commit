@@ -1,0 +1,27 @@
+#!/bin/sh
+
+KOTLIN_FILES=$(git diff --cached --name-only --diff-filter=ACMR | grep '\.kt$')
+
+if [ -z "$KOTLIN_FILES" ]; then
+    exit 0
+fi
+
+echo "Running ktlint format..."
+
+# GitHub Desktop's bundled Git shell is MSYS without cygpath, which ./gradlew needs on Windows: use gradlew.bat there.
+if command -v cygpath >/dev/null 2>&1 || ! command -v cmd.exe >/dev/null 2>&1; then
+    ./gradlew ktlintFormat --daemon
+else
+    cmd.exe //c '.\gradlew.bat ktlintFormat --daemon'
+fi
+
+if [ $? -ne 0 ]; then
+    echo ""
+    echo "ktlint format failed. Please fix the issues manually."
+    exit 1
+fi
+
+echo "Re-staging formatted files..."
+echo "$KOTLIN_FILES" | xargs git add
+
+exit 0

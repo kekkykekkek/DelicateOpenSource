@@ -1,0 +1,9 @@
+{
+  "id": "hello-plugin",
+  "name": "Hello",
+  "version": "1.0",
+  "api": 1,
+  "main": "com.example.hello.HelloPlugin",
+  "package": "com.example.hello",
+  "authors": ["Delicate"]
+}

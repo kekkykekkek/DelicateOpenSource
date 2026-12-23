@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "delicate-gametest",
+  "version": "1.0.0",
+  "name": "Delicate game tests",
+  "environment": "client",
+  "mixins": ["delicate-gametest.mixins.json"],
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "dev.delicate.gametest.CrystalDamageTest",
+      "dev.delicate.gametest.GrimSelfCheckTest"
+    ]
+  },
+  "depends": {
+    "delicate": "*"
+  }
+}
