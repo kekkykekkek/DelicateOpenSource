@@ -1,0 +1,12 @@
+{
+  "id": "example-java",
+  "name": "Example (Java)",
+  "version": "${version}",
+  "description": "A module and a command, written in Java",
+  "authors": ["you"],
+  "url": "https://github.com/you/example-plugin",
+  "main": "com.example.delicate.ExamplePlugin",
+  "api": 1,
+  "minecraft": ["${minecraft}"],
+  "depends": []
+}

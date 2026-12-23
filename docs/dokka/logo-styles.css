@@ -1,0 +1,23 @@
+/*
+ * Delicate's logo in the API reference's header, in place of Dokka's.
+ */
+:root {
+    --dokka-logo-image-url: url('../images/delicate-logo.svg');
+    --dokka-logo-height: 27px;
+    --dokka-logo-width: 120px;
+}
+
+/*
+ * The wordmark spells the name, its crystal D standing as the capital, so the link's own text ("delicate") is hidden
+ * from sight; screen readers still read it. Dokka hands the logo's height and width to background-size in the wrong
+ * order, which only shows with a logo that is not square, so the size is set here.
+ */
+#navigation-wrapper .library-name--link {
+    font-size: 0;
+}
+
+#navigation-wrapper .library-name--link::before {
+    width: 120px;
+    height: 27px;
+    background-size: contain;
+}
