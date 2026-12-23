@@ -1,0 +1,6 @@
+share.delicateclient.dev {
+	request_body {
+		max_size 256KiB
+	}
+	reverse_proxy 127.0.0.1:8085
+}

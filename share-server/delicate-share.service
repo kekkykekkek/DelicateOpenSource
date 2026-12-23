@@ -1,0 +1,23 @@
+[Unit]
+Description=Delicate config share server (share.delicateclient.dev)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=delicate-share
+Group=delicate-share
+StateDirectory=delicate-share
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /opt/delicate-share/delicate_share.py serve --host 127.0.0.1 --port 8085 --db /var/lib/delicate-share/configs.db --trust-proxy
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/delicate-share
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

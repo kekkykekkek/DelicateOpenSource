@@ -1,0 +1,10 @@
+{
+  "id": "hello-hud",
+  "name": "Hello HUD",
+  "version": "1.0",
+  "api": 1,
+  "main": "com.example.hudtext.HudTextPlugin",
+  "package": "com.example.hudtext",
+  "authors": ["Delicate"],
+  "permissions": ["modules", "render.hud"]
+}

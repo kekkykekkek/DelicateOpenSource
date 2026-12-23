@@ -1,0 +1,15 @@
+[Unit]
+Description=Daily backup of Delicate's config share database
+After=delicate-share.service
+
+[Service]
+Type=oneshot
+User=delicate-share
+Group=delicate-share
+StateDirectory=delicate-share
+ExecStart=/usr/bin/python3 /opt/delicate-share/delicate_share.py snapshot --dir /var/lib/delicate-share/backups --keep 14 --db /var/lib/delicate-share/configs.db
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/delicate-share

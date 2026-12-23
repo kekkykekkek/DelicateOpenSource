@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "delicate",
+  "version": "${version}",
+  "name": "Delicate",
+  "description": "Anarchy utility mod",
+  "authors": ["elpablo5542", "netkek", "TriMe"],
+  "contact": {
+    "homepage": "https://delicateclient.dev/"
+  },
+  "license": "GPL-3.0-only",
+  "icon": "assets/logo.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "dev.delicate.DelicateMod"
+      }
+    ]
+  },
+  "mixins": ["delicate.mixins.json"],
+  "accessWidener": "delicate.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=1.13.13+kotlin.2.4.10",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
